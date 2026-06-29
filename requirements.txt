@@ -1,0 +1,9 @@
+streamlit
+agno
+groq
+openai
+python-dotenv
+transformers
+torch
+pillow
+sentencepiece
